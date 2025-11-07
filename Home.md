@@ -204,7 +204,7 @@ curl -X POST http://localhost:8000/document/create \
 
 ## 📜 License
 
-MIT License - Copyright (c) 2025 Tymofii Shchur Viktorovych
+SSPL License - Copyright (c) 2025 Tymofii Shchur Viktorovych
 
 ---
 
